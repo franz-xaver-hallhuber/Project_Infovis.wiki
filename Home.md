@@ -18,4 +18,4 @@ Dokumente:
 Zu Dokumentationszwecken dient [dieses](https://github.com/franz-xaver-hallhuber/Project_Infovis/wiki) Wiki.
 
 ## Mockup
-[Mockup.png](https://github.com/franz-xaver-hallhuber/Project_Infovis/blob/master/Organisation/Mockup.png)
+[![Mockup.png](https://github.com/franz-xaver-hallhuber/Project_Infovis/blob/master/Organisation/Mockup.png?raw=false)](https://github.com/franz-xaver-hallhuber/Project_Infovis/blob/master/Organisation/Mockup.png)
